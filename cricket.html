@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .feild {
+            border: 2px solid rebeccapurple;
+        }
+        .bat{
+            transition: transform 0.1s;
+        }
+        .ball{
+            background-color: red;
+            height: 80px;
+            width: 80px;
+            border-radius: 50%;
+            position: relative;
+            margin-left: 1045px;
+            transition: transform 0.6s ease-out 0.1s  ;
+        }
+        .feild:hover .ball {
+            transform: translate(1000px,-500px) ;
+           
+        }
+        .feild:hover .bat {
+            transform: rotate(-60deg);
+            transform-origin: top right;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="feild"><img src="./cricketbat.png" alt="" class="bat">
+        <div class="ball"></div>
+    </div>
+</body>
+
+</html>
